@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    // We can specify the target JS version to compile our Typescript code to
+    "target": "es6",
+    "module": "es6",
+    "lib": ["es6", "DOM"],
+    "esModuleInterop": true
+  }
+}
